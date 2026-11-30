@@ -44,6 +44,4 @@ The full model outperformed the majority-class baseline of 58.53% accuracy.
 ## Limitations
 A recorded arrest ID does not necessarily mean that an arrest did not occur when the ID is missing. The target reflects recorded data in the downloaded dataset. This model identifies statistical patterns and does not establish causality or assess individual cases.
 
----
-
 *Academic project for SDS 307 – Modern Regression Analysis.*
