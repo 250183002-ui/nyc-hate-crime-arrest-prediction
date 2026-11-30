@@ -1,4 +1,4 @@
-# nyc-hate-crime-arrest-prediction
+
 # NYC Hate Crime Arrest Prediction
 
 ## Overview
